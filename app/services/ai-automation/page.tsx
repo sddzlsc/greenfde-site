@@ -9,7 +9,7 @@ import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import type { Faq } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "AI workflow automation services",
+  title: "AI automation agency & workflow services",
   description:
     "AI workflow automation for document-heavy, high-handoff operations. We map the process, remove the manual glue and use AI only where it earns its place. Pilots from US$4,900.",
   alternates: { canonical: "/services/ai-automation/" },

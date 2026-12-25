@@ -9,7 +9,7 @@ import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import type { Faq } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "AI agent development services",
+  title: "AI agent development company & services",
   description:
     "Custom AI agent development for support triage, research, document and back-office workflows. RAG, tool use, guardrails, evaluations and production deployment. Pilots from US$4,900.",
   alternates: { canonical: "/services/ai-agent-development/" },

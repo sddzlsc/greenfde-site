@@ -10,7 +10,7 @@ import { faqSchema } from "@/lib/schema";
 import { homeFaqs, mailto, services } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "GreenFDE — Forward-deployed AI engineers who ship" },
+  title: { absolute: "GreenFDE — AI automation & forward-deployed engineering" },
   description:
     "GreenFDE embeds senior engineers with your team to design, build and ship AI agents, workflow automation and custom software. Start with a fixed-scope five-day AI Opportunity Sprint for US$490.",
   alternates: { canonical: "/" },

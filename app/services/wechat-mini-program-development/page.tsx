@@ -9,7 +9,7 @@ import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import type { Faq } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "WeChat Mini Program development for global brands",
+  title: "WeChat Mini Program development company",
   description:
     "WeChat Mini Program development for international teams: retail, membership, booking and field operations in mainland China. Native or Taro builds, WeChat login, payments and launch coordination. From US$3,900.",
   alternates: { canonical: "/services/wechat-mini-program-development/" },

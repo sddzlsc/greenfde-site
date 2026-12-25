@@ -18,7 +18,7 @@ const bingVerification = process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION;
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "GreenFDE — Forward-deployed AI engineers who ship",
+    default: "GreenFDE — AI automation & forward-deployed engineering",
     template: "%s | GreenFDE",
   },
   description: site.description,
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "/",
     siteName: site.name,
-    title: "GreenFDE — Forward-deployed AI engineers who ship",
+    title: "GreenFDE — AI automation & forward-deployed engineering",
     description: site.description,
     images: [
       {
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "GreenFDE — Forward-deployed AI engineers who ship",
+    title: "GreenFDE — AI automation & forward-deployed engineering",
     description: site.description,
     images: ["/og.png"],
   },
