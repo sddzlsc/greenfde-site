@@ -1,6 +1,6 @@
 # GreenFDE website
 
-Production site for **greenfde.com**: a fast, server-rendered (statically exported) English service site for forward-deployed AI engineering.
+Production site for **[greenfde.com](https://greenfde.com/)**: a fast, server-rendered (statically exported) English service site for forward-deployed AI engineering.
 
 Built with Next.js 16 (App Router), React 19, TypeScript and plain CSS. No client framework, no CMS, no ads.
 
