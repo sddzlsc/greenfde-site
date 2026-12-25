@@ -9,7 +9,7 @@ GreenFDE is a small, senior forward-deployed engineering practice that helps tea
 
 GreenFDE is not a body shop, not a model reseller and not a strategy-deck firm. We do not resell model API credits. We prefer the least complex system that solves the problem, and we will recommend against building when a rule, better form, off-the-shelf tool or process fix is the right answer.
 
-Contact: hello@greenfde.com
+Contact: sddzlsc@gmail.com
 Phone / WeChat: +86 183 1585 2058
 WeChat ID: 18315852058
 Website: https://greenfde.com/
@@ -190,7 +190,7 @@ We maintain a free Chinese-language open-source FDE field guide: https://sddzlsc
 
 ## Contact and next step
 
-Email a paragraph to hello@greenfde.com or call / WeChat +86 183 1585 2058. Useful details: what the workflow is; who does it and how often; where it goes wrong or what takes longest; rough volume/hours per week; any deadline, data, system or budget constraints. Do not send passwords, personal data or confidential documents in a first email. We reply within one business day.
+Email a paragraph to sddzlsc@gmail.com or call / WeChat +86 183 1585 2058. Useful details: what the workflow is; who does it and how often; where it goes wrong or what takes longest; rough volume/hours per week; any deadline, data, system or budget constraints. Do not send passwords, personal data or confidential documents in a first email. We reply within one business day.
 
 If an AI Opportunity Sprint is not appropriate, we will say so on a 20-minute fit call.
 

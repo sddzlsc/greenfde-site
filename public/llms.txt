@@ -18,7 +18,7 @@
   - WeChat Mini Program — from US$3,900, typically 4–8 weeks
   - Focused custom software — from US$4,900
   - Care & evolution — from US$300/month
-- Contact: hello@greenfde.com · +86 183 1585 2058 (phone / WeChat) · WeChat ID 18315852058
+- Contact: sddzlsc@gmail.com · +86 183 1585 2058 (phone / WeChat) · WeChat ID 18315852058
 - Free resources:
   - AI automation ROI calculator: https://greenfde.com/ai-automation-roi-calculator/
   - Chinese FDE field guide (open source): https://sddzlsc.github.io/fde/

@@ -9,7 +9,7 @@ import { mailto, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact — tell us what’s breaking",
   description:
-    "Tell GreenFDE which workflow is breaking. Email hello@greenfde.com or call / WeChat +86 183 1585 2058. We reply within one business day.",
+    "Tell GreenFDE which workflow is breaking. Email sddzlsc@gmail.com or call / WeChat +86 183 1585 2058. We reply within one business day.",
   alternates: { canonical: "/contact/" },
 };
 

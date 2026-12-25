@@ -19,7 +19,15 @@ export function SiteFooter() {
             <p className="footer-fine">
               Working globally from UTC+8.
               <br />
+              US · Canada · UK/EU · Australia
+              <br />
               English · 中文
+            </p>
+            <p className="footer-sister">
+              Sister practices:{" "}
+              <a href="https://wiwana.com/">Wiwana — websites &amp; apps</a>
+              {" · "}
+              <a href="https://shunwoit.com/">Shunwo — WeChat &amp; China</a>
             </p>
           </div>
 

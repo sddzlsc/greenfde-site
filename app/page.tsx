@@ -109,7 +109,7 @@ export default function HomePage() {
             <ul className="hero-meta" aria-label="Working style">
               <li>Remote-first</li>
               <li>On-site when it matters</li>
-              <li>Global delivery</li>
+              <li>US · Canada · UK/EU · Australia</li>
               <li>UTC+8 with overlap</li>
             </ul>
           </div>

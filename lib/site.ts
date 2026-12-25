@@ -4,14 +4,28 @@ export const site = {
   tagline: "Forward-deployed AI engineers who ship.",
   description:
     "GreenFDE embeds senior engineers with your team to design, build and ship AI agents, workflow automation and custom software. Start with a fixed-scope five-day AI Opportunity Sprint.",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@greenfde.com",
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "sddzlsc@gmail.com",
   phoneDisplay: "+86 183 1585 2058",
   phoneHref: "tel:+8618315852058",
   wechat: "18315852058",
   github: "https://github.com/sddzlsc/fde",
   guide: "https://sddzlsc.github.io/fde/",
+  markets: ["United States", "Canada", "United Kingdom & EU", "Australia"],
   updated: "2026-12-25",
 } as const;
+
+export const sisterSites = [
+  {
+    name: "Wiwana",
+    url: "https://wiwana.com/",
+    desc: "AI-native websites, web apps and mobile apps",
+  },
+  {
+    name: "Shunwo",
+    url: "https://shunwoit.com/",
+    desc: "WeChat Mini Programs and China-market software",
+  },
+] as const;
 
 export function mailto(subject = "Project enquiry", body = "") {
   const query = new URLSearchParams({ subject });

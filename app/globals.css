@@ -1676,6 +1676,23 @@ p {
   text-transform: uppercase;
 }
 
+.footer-sister {
+  margin: 0 0 18px;
+  color: rgba(243, 239, 228, 0.46);
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+
+.footer-sister a {
+  color: var(--lime);
+  text-decoration: none;
+}
+
+.footer-sister a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .footer-label {
   margin: 8px 0 18px;
   color: var(--lime);
