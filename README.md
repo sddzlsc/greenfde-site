@@ -37,12 +37,12 @@ Copy `.env.example` to `.env.local`. Only `NEXT_PUBLIC_*` values are embedded in
 | `NEXT_PUBLIC_GA_ID` | **New** GA4 measurement ID for GreenFDE. Leave empty to omit analytics. Do not reuse wiwana/shunwoit IDs. |
 | `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | Google Search Console HTML-tag verification token (the `content` value only). |
 | `NEXT_PUBLIC_BING_SITE_VERIFICATION` | Bing Webmaster verification token. |
-| `NEXT_PUBLIC_CONTACT_EMAIL` | Default `sddzlsc@gmail.com` — **must exist and be monitored before publishing**. |
+| `NEXT_PUBLIC_CONTACT_EMAIL` | Default `sddzlsc@gmail.com` — confirmed contact email; override only if it changes. |
 | `NEXT_PUBLIC_CONTACT_PHONE` | Displayed phone number. Currently +86 183 1585 2058 (existing site number). |
 
 ## Pre-launch checklist (important)
 
-1. **Email**: create `sddzlsc@gmail.com` (Cloudflare Email Routing → your inbox, or Zoho/Google Workspace) and send a test. Every CTA uses `mailto:sddzlsc@gmail.com`.
+1. **Email**: contact email is `sddzlsc@gmail.com` in `lib/site.ts`, and every CTA uses that mailto. Send a test message before outreach.
 2. **Pricing**: launch prices are proposals from this project: Sprint US$490, pilot from US$4,900, Embedded from US$7,500/mo, WeChat from US$3,900, software from US$4,900, care from US$300/mo. Edit `lib/site.ts` and the text in `/pricing`, `/ai-opportunity-sprint`, service pages and `public/llms*.txt` before publishing if the numbers differ.
 3. **Payment**: the site takes enquiries, not card payments. For the first paid Sprint, reply with an invoice or payment link (Stripe, Creem, Lemon Squeezy, Waffo or PayPal — whichever the business has). Do not publish a checkout link until it works.
 4. **Verification**: after DNS is live, add `sc-domain:greenfde.com` to Search Console and create a new GA4 property. Put IDs in Vercel env vars and redeploy.
