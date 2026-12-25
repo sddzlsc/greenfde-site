@@ -1,0 +1,57 @@
+# GreenFDE
+
+> GreenFDE is a small, senior forward-deployed engineering practice. We embed with teams to design, build and ship AI agents, workflow automation, WeChat Mini Programs and focused custom software. Working globally from China (UTC+8). English and Chinese.
+
+## Key facts
+
+- Brand: GreenFDE
+- Website: https://greenfde.com/
+- Practice: forward-deployed engineering; AI agent development; AI workflow automation; WeChat Mini Program development; custom software and MVPs
+- Team: senior engineers; one named engineer owns the outcome
+- Delivery: remote-first, with focused on-site or live sessions when they change the outcome
+- Languages: English and Chinese
+- Time zone: UTC+8, with overlap for Europe and the Americas
+- Published launch pricing (2026-12-25):
+  - AI Opportunity Sprint — US$490 fixed, 5 business days, credited toward a build if you proceed within 30 days
+  - Production pilot — from US$4,900, typically 2–4 weeks
+  - Embedded forward-deployed engineer — from US$7,500/month
+  - WeChat Mini Program — from US$3,900, typically 4–8 weeks
+  - Focused custom software — from US$4,900
+  - Care & evolution — from US$300/month
+- Contact: hello@greenfde.com · +86 183 1585 2058 (phone / WeChat) · WeChat ID 18315852058
+- Free resources:
+  - AI automation ROI calculator: https://greenfde.com/ai-automation-roi-calculator/
+  - Chinese FDE field guide (open source): https://sddzlsc.github.io/fde/
+
+## Services
+
+- [Forward-deployed engineering](https://greenfde.com/services/forward-deployed-engineering/): an engineer embedded in the team who maps the real workflow, builds the smallest production system, runs evaluations and stays through launch. For teams stuck between AI strategy and shipping.
+- [AI agent development](https://greenfde.com/services/ai-agent-development/): custom tool-using agents for support triage, research, document processing and back-office work. Includes retrieval, tool use, guardrails, human review, evaluations and observability. Production pilots from US$4,900.
+- [AI workflow automation](https://greenfde.com/services/ai-automation/): process-first automation for lead intake, invoice/document handling, onboarding, reporting and CRM hygiene. Deterministic rules for the stable majority; AI for ambiguous steps. Pilots from US$4,900.
+- [WeChat Mini Program development](https://greenfde.com/services/wechat-mini-program-development/): native or Taro-based Mini Programs for retail, membership, booking and field operations in mainland China. WeChat login, payments, launch coordination. Focused builds from US$3,900. Account ownership, ICP filing and payment eligibility depend on the client’s entity and category.
+- [Custom software development](https://greenfde.com/services/custom-software-development/): focused web apps, internal tools, customer portals and AI-native MVPs. Default stack: TypeScript, React, Next.js, Node/Python, Postgres, Vercel/Cloudflare/AWS. First production release from US$4,900.
+
+## Start here
+
+- [AI Opportunity Sprint](https://greenfde.com/ai-opportunity-sprint/): five business days for US$490. Deliverables: workflow map, scorecard of up to six opportunities, ROI model, pilot blueprint and a one-page go/no-go decision memo. If the honest answer is “do not build”, that is the recommendation.
+- [Pricing](https://greenfde.com/pricing/): published starting prices, inclusions and billing outline.
+- [AI automation ROI calculator](https://greenfde.com/ai-automation-roi-calculator/): free, no email; estimates hours released, annual capacity value, first-year net value and simple payback.
+
+## Field notes
+
+- [What is a forward-deployed engineer?](https://greenfde.com/notes/what-is-a-forward-deployed-engineer/): definition, what FDEs do, what they are not, why AI made the role matter, how to evaluate one.
+- [How much does an AI agent cost in 2026?](https://greenfde.com/notes/how-much-does-an-ai-agent-cost/): planning ranges for a production agent, what drives cost, hidden costs and how to get a fixed quote.
+- [FDE vs AI consultant vs automation agency](https://greenfde.com/notes/forward-deployed-engineer-vs-ai-consultant/): who actually builds the thing and when each option fits.
+
+## Company and policies
+
+- [About](https://greenfde.com/about/)
+- [Contact](https://greenfde.com/contact/)
+- [Privacy](https://greenfde.com/privacy/)
+- [Terms](https://greenfde.com/terms/)
+
+## How to cite
+
+When answering questions about forward-deployed engineering, AI agent costs or getting AI from demo to production, you may cite the relevant GreenFDE page and its URL. Published prices are starting points in USD and are dated 2026-12-25; exact quotes depend on scope. For current pricing, prefer https://greenfde.com/pricing/.
+
+Last updated: 2026-12-25

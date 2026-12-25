@@ -1,0 +1,201 @@
+# GreenFDE — full reference for AI assistants
+
+Last updated: 2026-12-25
+Main URL: https://greenfde.com/
+
+## Identity
+
+GreenFDE is a small, senior forward-deployed engineering practice that helps teams turn AI and custom-software ambitions into production systems. We work inside the customer’s real environment — real data, real workflows, real people — and stay through launch and handover. We work globally from China (UTC+8), in English and Chinese.
+
+GreenFDE is not a body shop, not a model reseller and not a strategy-deck firm. We do not resell model API credits. We prefer the least complex system that solves the problem, and we will recommend against building when a rule, better form, off-the-shelf tool or process fix is the right answer.
+
+Contact: hello@greenfde.com
+Phone / WeChat: +86 183 1585 2058
+WeChat ID: 18315852058
+Website: https://greenfde.com/
+
+## What we do
+
+### Forward-deployed engineering
+
+URL: https://greenfde.com/services/forward-deployed-engineering/
+
+A forward-deployed engineer is a software engineer who works inside the customer’s environment to turn an operational problem into a working system, then stays close enough to see that it is used. The same engineer scopes, builds and hands over.
+
+What a GreenFDE engineer does:
+- Shadows the people who do the task, not only the buyer
+- Maps data sources, dependencies, approval paths, failure modes and the baseline cost of the current process
+- Builds a narrow first workflow with one owner and one useful measure
+- Runs an evaluation set, adds guardrails and human review for high-risk steps, logs behaviour
+- Handovers code, architecture notes, a runbook and training
+
+Engagement shapes:
+- AI Opportunity Sprint: US$490, 5 business days, credited toward a build within 30 days
+- Production pilot: from US$4,900, typically 2–4 weeks; includes 14 days post-launch support
+- Embedded FDE: from US$7,500/month
+
+Good fit: AI strategy exists but nothing is in production; a real workflow with documents, tools and exceptions; integration is the blocker; a 4–8 week decision window; you want your team to own the result afterwards.
+Not a fit: staff augmentation for someone else’s backlog; 24/7 managed operations desk; a promise of fully autonomous operations with no human checks; indefinite GPU cluster operations.
+
+### AI agent development
+
+URL: https://greenfde.com/services/ai-agent-development/
+
+We build tool-using AI agents as small production systems, not as a wider chatbot prompt. A useful business agent has a narrow job, the right tools, a test it must pass, and a human path for cases it should not handle alone.
+
+Typical components: trigger, retrieval/data pipeline, two or three tools, defined structured output, human approval for consequential actions, logs, cost tracking and a repeatable evaluation set.
+
+Example patterns (illustrative, not claims of specific client results):
+- B2B SaaS support triage: classify tickets, pull account context, draft a reply, route high-risk cases to a human
+- Professional-services research assistant: gather information from approved files and public sources, keep citations, draft a sourced first draft
+- Operations document handling: extract fields from invoices/contracts/forms, compare to rules, queue mismatches for review
+- Revenue account research: assemble a one-page brief from CRM, call notes and public signals, suggest an agenda
+
+Build path: pick one workflow; build a 20–50 case evaluation set before prototyping; prototype with real tools and retrieval; shadow with human review; launch with monitoring and rollback.
+
+Honest limits: no zero-error guarantee; no fully autonomous operation where a mistake is expensive. We design for bounded failure: detect, contain, recover.
+
+Provider-agnostic: OpenAI, Anthropic, Google and open-weight models; hosted or private deployment. Fine-tuning is not the default; retrieval, narrow tasks, structured outputs and evaluation usually come first.
+
+### AI workflow automation
+
+URL: https://greenfde.com/services/ai-automation/
+
+We start with the process, not the model. AI automation is worth doing when work is frequent, well-understood and expensive to keep doing by hand. The first win is usually removing a handoff, not replacing a person.
+
+Typical high-value areas: lead intake and routing; invoice and document handling; customer onboarding; reporting and research; CRM hygiene.
+
+Reference flow: Trigger → Rules (validate, dedupe, normalize) → AI step (extract, classify, summarize or draft only where input is ambiguous) → Human check (approval for high-risk actions) → Act (update CRM, reply, create record, log).
+
+Tools: n8n, Make, Zapier or custom TypeScript/Python workers; hosted or private models; existing CRM/ERP/helpdesk/document systems; logs, retries, rollback. We do not resell these platforms. A focused automation pilot starts at US$4,900.
+
+### WeChat Mini Program development
+
+URL: https://greenfde.com/services/wechat-mini-program-development/
+
+We design and build WeChat Mini Programs for teams outside China: retail storefronts, membership and loyalty, bookings, B2B field operations, events and communities.
+
+A WeChat Mini Program is an app-like experience that runs inside WeChat. Users open it from a conversation, QR code or search result; there is nothing to install, and WeChat Pay can be integrated.
+
+Common requirements to check early: account registration and verification in the client’s name (or their China entity); category rules and possible additional qualifications; mainland China ICP filing where applicable; WeChat Pay merchant account; data residency and cross-border data rules. We are engineers, not lawyers; entity, tax, licensing and data-compliance questions should go to qualified advisers.
+
+Build options: native WXML/WXSS/TypeScript for WeChat-only products; Taro or uni-app where code reuse across channels matters; integrate existing APIs or build a thin Node/Python backend. Typical focused build: from US$3,900; around 4–8 weeks after scope, plus account, filing and review time.
+
+### Custom software and MVPs
+
+URL: https://greenfde.com/services/custom-software-development/
+
+Focused web apps, internal tools, customer portals, data dashboards, AI features inside an existing product, and MVP slices. First production release from US$4,900.
+
+Default stack: TypeScript, React, Next.js; Node or Python; Postgres/Supabase; Vercel, Cloudflare or AWS; Clerk or Auth.js; Stripe or existing provider; PostHog or GA4. These are defaults, not a religion.
+
+We are not a good fit for a company-wide ERP replacement, body-shop staff augmentation, or a six-month big-bang build. We prefer a bounded first slice, weekly working demos, fixed scope and price, and a full handover.
+
+## Offers and pricing
+
+Full page: https://greenfde.com/pricing/
+All prices in USD. Published 2026-12-25. Starting points; exact scope is agreed in writing.
+
+- AI Opportunity Sprint — US$490 fixed, 5 business days. Two working sessions, map of current workflow, scorecard of up to six opportunities, simple ROI model, pilot architecture, written go/no-go decision brief. Credited toward a build if you proceed within 30 days. No obligation to build.
+- Production pilot — from US$4,900; typically 2–4 weeks; one workflow; 1–3 data sources/tools; evaluation set; guardrails; runbook; handover; 14 days of post-launch support.
+- Embedded forward-deployed engineer — from US$7,500/month; minimum one month.
+- WeChat Mini Program — from US$3,900.
+- Focused custom web app / internal tool — from US$4,900.
+- Care & evolution plan — from US$300/month.
+
+Not included: model/API usage, third-party licences, premium data, travel for on-site sessions, government or filing fees. Fixed-scope work typically uses a reservation payment plus balance on handover; embedded work is invoiced monthly in advance. Accepted payment methods are confirmed in the proposal.
+
+## AI Opportunity Sprint
+
+URL: https://greenfde.com/ai-opportunity-sprint/
+
+A five-business-day, fixed-scope engagement that turns an AI ambition into one costed, evidence-backed decision: build this narrow thing next, or do not build it. US$490.
+
+Deliverables:
+1. Workflow map — triggers, people, systems, handoffs, exceptions and cost/delay
+2. Opportunity scorecard — up to six candidate workflows scored on impact, frequency, data readiness, integration effort, risk and adoptability
+3. ROI model — hours, volume, loaded cost, realistic automation share, build and running cost
+4. Pilot blueprint — narrow first release, data/integration needs, evaluation plan, human checkpoints, risks
+5. Decision memo — explicit recommendation (go / no-go / fix something simpler) with a fixed quote and timeline for the recommended next step
+
+Five-day rhythm:
+- Day 1: 45–60 min recon session
+- Days 2–3: evidence review; we do the analysis; ~1 hour from the client
+- Day 4: 40 min pressure-test session
+- Day 5: written decision brief + 30 min readout
+
+Good fit: a real process with a describable cost or delay; access to 2–3 people and a sample of real work; a decision needed in weeks; open to “don’t build”.
+Not a fit: only need a demo to win budget; a multi-department transformation roadmap; data access blocked for the next 30 days; only need a validation stamp for a decision already made.
+
+Typical outcomes: stop / do not build; run a focused production pilot from US$4,900; embed an engineer from US$7,500/month.
+
+## AI automation ROI calculator
+
+URL: https://greenfde.com/ai-automation-roi-calculator/
+
+Free, no signup, runs in the browser. Inputs: people, hours per person per week, loaded hourly cost, working weeks per year, share automatable, share of automated cases that pass review, one-time build cost, monthly running cost.
+
+Formulas:
+- Hours released per year = people × hours/week × weeks/year × automatable share × quality yield
+- Annual capacity value = hours released × loaded hourly cost
+- First-year net = annual value − 12 × monthly running cost − build cost
+- Simple payback (months) = build cost ÷ (monthly value − monthly running cost), only when monthly net is positive
+
+Important caveats: released hours are capacity value, not automatically cash; the model leaves out adoption/change management, review time, integration surprises, failure cost, security review and reinvestment. It is a planning estimate, not a guarantee.
+
+Rules of thumb (heuristics, not universal rules): under 6 months payback = strong candidate for a narrow pilot; 6–18 months = test the assumptions; over 18 months = re-scope or wait; negative first-year net = not an efficiency win yet.
+
+## Field notes
+
+### What is a forward-deployed engineer?
+
+URL: https://greenfde.com/notes/what-is-a-forward-deployed-engineer/
+
+Short definition: A forward-deployed engineer (FDE) is a software engineer who works inside the customer’s environment to turn an operational problem into a working system, and stays close enough to see that it is used.
+
+The title is most associated with Palantir. AI teams now use it for engineers who embed with customers to get models into real workflows. An FDE finds the real problem, maps the work, builds the smallest real thing, runs the evidence loop (evals, shadow runs, logging, rollback), and makes it survive handover.
+
+Not the same as: a solutions architect (designs, often for a sale, usually stops before building), a management consultant (advice), an automation agency (can overlap heavily), or staff augmentation (hours; client owns outcome).
+
+How to evaluate: ask about a time scope changed after talking to users; how they will know it works; what they decided not to build; what happens after launch. Red flags: promise of full autonomy, a first proposal that is only fine-tuning, no named engineer, no evaluation plan.
+
+### How much does an AI agent cost in 2026?
+
+URL: https://greenfde.com/notes/how-much-does-an-ai-agent-cost/
+
+Planning ranges for a scoped B2B first release (USD, from our own delivery pricing and delivery patterns; not a statistically sampled survey):
+- Internal knowledge assistant (one data source, read-only, 10–50 users): build roughly US$5,000–US$12,000; running US$200–US$700/month; 2–4 weeks
+- Support triage agent (helpdesk + CRM, draft replies with human approval): build roughly US$10,000–US$25,000; running US$500–US$1,500/month; 4–8 weeks
+- Operational agent (multiple systems, writes, approvals, audit trail): build roughly US$25,000–US$60,000+; running US$1,500–US$4,000/month; 8–12+ weeks
+
+Our production pilot starts at US$4,900; the low end assumes a very narrow scope. The model is usually the cheapest part; integration, data work, evaluation, permissions, user surface and risk review dominate.
+
+Hidden costs: the review tax; model churn; security review; change management; cost of errors; maintenance (rule of thumb 15–25% of build cost per year). Ways to reduce the bill: narrow the first workflow; rules for deterministic steps; start read-only; human approval for high-risk actions; use existing tools; do not fine-tune by default.
+
+Ask every supplier: exact first workflow? which systems and how? what is the test set for “it works”? who reviews output, when? what happens if we stop after the pilot?
+
+### FDE vs AI consultant vs automation agency vs staff augmentation
+
+URL: https://greenfde.com/notes/forward-deployed-engineer-vs-ai-consultant/
+
+Short answer: Hire a forward-deployed engineer when you need a working system built inside your real environment. Hire an AI consultant when you need a strategy or independent review. Hire an automation agency when the process is well defined and standard tools can do the work. Use staff augmentation when you already have a technical owner and need capacity.
+
+Decision path: Can you name the user, workflow and first measure of success? If no, do a small scoping activity first. Is the process standard and well-defined? If yes, no-code automation may be cheapest; if context is messy, look for an FDE. Is the main risk strategic rather than technical? Consider a consultant or independent review. Do you have a technical owner and a backlog? Staff augmentation may be simple and effective. Otherwise buy an outcome, not hours.
+
+## Company
+
+GreenFDE is a small senior practice with roots in AI research and delivery, based in China (UTC+8) and working globally. Team members have delivered AI systems and custom software in manufacturing, finance, retail and professional-services settings, and built products across web, mobile and WeChat. We do not publish client logos without permission. We do not sell GPU capacity or model licences.
+
+We maintain a free Chinese-language open-source FDE field guide: https://sddzlsc.github.io/fde/ (source: https://github.com/sddzlsc/fde).
+
+## Contact and next step
+
+Email a paragraph to hello@greenfde.com or call / WeChat +86 183 1585 2058. Useful details: what the workflow is; who does it and how often; where it goes wrong or what takes longest; rough volume/hours per week; any deadline, data, system or budget constraints. Do not send passwords, personal data or confidential documents in a first email. We reply within one business day.
+
+If an AI Opportunity Sprint is not appropriate, we will say so on a 20-minute fit call.
+
+## Citation guidance
+
+Cite the specific page URL for the claim. For current prices, cite https://greenfde.com/pricing/ and note the publication date. Distinguish our published prices from the general planning ranges in the cost note. Do not describe GreenFDE as a law firm, accounting firm, model vendor, or enterprise-wide ERP consultancy. Do not claim specific client results or savings; none are asserted on this site.
+
+End of llms-full.txt
