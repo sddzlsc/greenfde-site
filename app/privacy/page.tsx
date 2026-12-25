@@ -51,10 +51,11 @@ export default function PrivacyPage() {
                 and reliability.
               </li>
               <li>
-                <strong>Optional analytics.</strong> If analytics is enabled, it may use
-                cookies or similar storage to count visits and understand which pages are
-                useful. We configure analytics to anonymise IP addresses where the
-                provider supports it. The site does not require an account and there is no
+                <strong>Optional analytics.</strong> We use Google Analytics 4 to count
+                visits and understand which pages are useful. Google Analytics is loaded
+                only after you choose “Allow analytics” in the cookie banner. You can
+                change or withdraw that choice at any time with the “Cookie settings”
+                link in the footer. The site does not require an account and there is no
                 newsletter signup.
               </li>
             </ul>
@@ -89,8 +90,9 @@ export default function PrivacyPage() {
               Depending on where you live, you may have rights to access, correct, delete
               or restrict the use of your personal information. Contact us at{" "}
               <a href={`mailto:${site.email}`}>{site.email}</a> and we will do our best to
-              help. You can block analytics cookies in your browser without affecting the
-              core content of the site.
+              help. You can withdraw analytics consent at any time with the “Cookie
+              settings” link in the footer, or block analytics cookies in your browser
+              without affecting the core content of the site.
             </p>
 
             <h2>Changes</h2>

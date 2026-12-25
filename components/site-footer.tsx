@@ -73,6 +73,7 @@ export function SiteFooter() {
         <div className="footer-bottom">
           <span>© 2026 GreenFDE. Built for the last mile.</span>
           <span className="footer-legal">
+            <button type="button" data-consent-open>Cookie settings</button>
             <Link href="/privacy/">Privacy</Link>
             <Link href="/terms/">Terms</Link>
           </span>
