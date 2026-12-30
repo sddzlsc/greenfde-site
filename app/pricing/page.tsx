@@ -6,14 +6,14 @@ import { ArrowUpRight, CheckIcon } from "@/components/icons";
 import { JsonLd } from "@/components/json-ld";
 import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
-import { offers, type Faq } from "@/lib/site";
+import { offers, type Faq , pageMeta } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Pricing — fixed-scope AI delivery",
+export const metadata: Metadata = pageMeta({
+  title: "Pricing — Fixed-Scope AI Delivery (Sprint US$490, Pilots From US$4,900)",
   description:
-    "GreenFDE pricing: AI Opportunity Sprint US$490; production pilots from US$4,900; embedded forward-deployed engineers from US$7,500/month; WeChat Mini Programs and custom software from US$3,900.",
-  alternates: { canonical: "/pricing/" },
-};
+    "Published GreenFDE pricing: 5-day AI Opportunity Sprint US$490, production pilots from US$4,900, embedded FDE from US$7,500/mo, WeChat Mini Programs from US$3,900.",
+  path: "/pricing/",
+});
 
 const faqs: Faq[] = [
   {

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { mailto, site } from "@/lib/site";
-import { ArrowRight } from "@/components/icons";
+import { ArrowRight, WhatsAppIcon } from "@/components/icons";
+import { WhatsAppLink } from "@/components/whatsapp-link";
 
 export function CtaBand({
   title = "Bring us the messy version.",
@@ -18,7 +19,14 @@ export function CtaBand({
         <h2 className="cta-band-title">{title}</h2>
         <p className="cta-band-body">{body}</p>
         <div className="actions">
-          <a className="btn btn-lime btn-large" href={mailto(subject)}>
+          <WhatsAppLink
+            location="cta_band"
+            className="btn btn-lime btn-large"
+            text={`Hi GreenFDE, ${subject}. I'd like to share a workflow we're looking to improve.`}
+          >
+            <WhatsAppIcon /> Chat on WhatsApp
+          </WhatsAppLink>
+          <a className="btn btn-ghost-light btn-large" href={mailto(subject)}>
             Email {site.email} <ArrowRight />
           </a>
           <Link className="btn btn-ghost-light btn-large" href="/ai-opportunity-sprint/">
@@ -26,7 +34,7 @@ export function CtaBand({
           </Link>
         </div>
         <p className="cta-band-fine">
-          Or call / WeChat {site.phoneDisplay}. A paragraph is plenty; no deck required.
+          WhatsApp, call or WeChat {site.phoneDisplay}. A paragraph is plenty; no deck required.
         </p>
       </div>
     </section>

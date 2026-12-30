@@ -5,14 +5,14 @@ import { ArrowUpRight } from "@/components/icons";
 import { JsonLd } from "@/components/json-ld";
 import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema } from "@/lib/schema";
-import { site } from "@/lib/site";
+import { site , pageMeta } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "About",
+export const metadata: Metadata = pageMeta({
+  title: "About GreenFDE — Senior Forward-Deployed AI Engineering Practice",
   description:
-    "GreenFDE is a small, senior forward-deployed engineering practice working globally from China (UTC+8). We help teams get AI and custom software into production.",
-  alternates: { canonical: "/about/" },
-};
+    "GreenFDE is a senior forward-deployed engineering practice working globally from UTC+8 (English & Chinese). We embed with teams to ship production AI systems.",
+  path: "/about/",
+});
 
 const beliefs = [
   {

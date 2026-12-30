@@ -4,14 +4,15 @@ import { ArticleShell } from "@/components/article-shell";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
 import { faqSchema } from "@/lib/schema";
-import { site, type Faq } from "@/lib/site";
+import { pageMeta, site, type Faq } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "What is a forward-deployed engineer?",
+export const metadata: Metadata = pageMeta({
+  title: "What Is a Forward-Deployed Engineer (FDE)? Role, Duties & Model",
   description:
-    "A forward-deployed engineer (FDE) is a software engineer who works inside the customer’s environment to build a production system, not just advise. What FDEs do, what they are not, and how to hire one.",
-  alternates: { canonical: "/notes/what-is-a-forward-deployed-engineer/" },
-};
+    "What does a forward-deployed engineer do? Clear guide to the FDE role, day-to-day responsibilities, job description, how FDE differs from consultants, and how to hire one.",
+  path: "/notes/what-is-a-forward-deployed-engineer/",
+  type: "article",
+});
 
 const faqs: Faq[] = [
   {
@@ -26,11 +27,20 @@ const faqs: Faq[] = [
     q: "Is a forward-deployed engineer the same as a solutions architect?",
     a: "Usually not. A solutions architect designs a solution, often to help a sale. An FDE is expected to build, test, deploy and hand over the system — and to stay close enough to discover that the original design was wrong.",
   },
+  {
+    q: "What does a forward-deployed engineer do day-to-day?",
+    a: "Day-to-day work splits between customer discovery and hands-on engineering: shadowing operators, inspecting live data and APIs, shipping narrow production code, writing evaluation sets for AI behavior, fixing edge cases in live workflows, and documenting the handover.",
+  },
+  {
+    q: "When should a company hire a forward-deployed engineer?",
+    a: "Hire or embed an FDE when you have a high-friction operational workflow, messy real-world data, and a clear business goal — but no internal engineer with the time to sit with the operators and ship a production system end-to-end.",
+  },
 ];
 
 const toc = [
   { id: "definition", label: "The short definition" },
   { id: "work", label: "What an FDE actually does" },
+  { id: "responsibilities", label: "Day-to-day role & duties" },
   { id: "not", label: "What an FDE is not" },
   { id: "why-now", label: "Why AI made the role matter" },
   { id: "evaluate", label: "How to evaluate an FDE" },
@@ -48,7 +58,7 @@ export default function ForwardDeployedEngineerArticle() {
             What is a <em>forward-deployed engineer?</em>
           </>
         }
-        schemaTitle="What is a forward-deployed engineer?"
+        schemaTitle="What Is a Forward-Deployed Engineer (FDE)? Role, Duties & Model"
         description="A clear, jargon-free explanation of the forward-deployed engineer role — what FDEs do, what they are not, and how to tell a good one from a solutions architect in a hoodie."
         date="2026-12-25"
         readTime="6 min read"
@@ -105,6 +115,35 @@ export default function ForwardDeployedEngineerArticle() {
             the next owner will be responsible for.
           </li>
         </ol>
+
+        <h2 id="responsibilities">Day-to-day responsibilities (the FDE job description)</h2>
+        <p>
+          If you are writing a forward-deployed engineer job description or evaluating an
+          embedded FDE partner, the role is defined by end-to-end ownership across four
+          concrete areas:
+        </p>
+        <ul>
+          <li>
+            <strong>Workflow discovery in the real environment:</strong> shadowing the
+            people who run the process, mapping exceptions, and finding where manual
+            handoffs actually break.
+          </li>
+          <li>
+            <strong>Production engineering and integration:</strong> writing TypeScript,
+            Python, SQL, and API glue to connect models and automation directly into
+            your CRM, ERP, helpdesk, or internal tools.
+          </li>
+          <li>
+            <strong>Evaluation, guardrails and observability:</strong> building test
+            sets from real historical cases, adding human-in-the-loop review for
+            high-risk actions, and monitoring live failure modes.
+          </li>
+          <li>
+            <strong>Deployment and handover:</strong> shipping into your environment,
+            writing runbooks, and training the team so the system keeps running on
+            Monday without permanent external dependency.
+          </li>
+        </ul>
 
         <h2 id="not">What a forward-deployed engineer is not</h2>
         <p>
@@ -228,6 +267,35 @@ export default function ForwardDeployedEngineerArticle() {
           with an abilities map, three labs and a delivery checklist. It is not a sales
           document. The English summary in this note is deliberately simpler.
         </p>
+
+        <h2>Related guides &amp; next steps</h2>
+        <ul>
+          <li>
+            <Link href="/notes/forward-deployed-engineer-vs-ai-consultant/">
+              AI consultant vs forward-deployed engineer (FDE): key differences
+            </Link>
+          </li>
+          <li>
+            <Link href="/notes/how-much-does-an-ai-agent-cost/">
+              How much does a production AI agent cost in 2026?
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/forward-deployed-engineering/">
+              GreenFDE forward-deployed engineering services (pilot from US$4,900)
+            </Link>
+          </li>
+          <li>
+            <Link href="/ai-opportunity-sprint/">
+              5-day AI Opportunity Sprint (US$490 fixed scope)
+            </Link>
+          </li>
+          <li>
+            <Link href="/ai-automation-roi-calculator/">
+              Free AI automation ROI calculator
+            </Link>
+          </li>
+        </ul>
 
         <h2 id="faq">Quick questions</h2>
         <FaqList items={faqs} id="article-faq" />

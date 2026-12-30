@@ -1,17 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, CheckIcon } from "@/components/icons";
+import { ArrowUpRight, CheckIcon, WhatsAppIcon } from "@/components/icons";
+import { WhatsAppLink } from "@/components/whatsapp-link";
 import { JsonLd } from "@/components/json-ld";
 import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema } from "@/lib/schema";
-import { mailto, site } from "@/lib/site";
+import { mailto, pageMeta, site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Contact — tell us what’s breaking",
+export const metadata: Metadata = pageMeta({
+  title: "Contact GreenFDE — WhatsApp, Email or 5-Day Sprint",
   description:
-    "Tell GreenFDE which workflow is breaking. Email sddzlsc@gmail.com or call / WeChat +86 183 1585 2058. We reply within one business day.",
-  alternates: { canonical: "/contact/" },
-};
+    "Message GreenFDE on WhatsApp (+86 183 1585 2058) or email sddzlsc@gmail.com with the workflow that is breaking. Reply within one business day, English & Chinese.",
+  path: "/contact/",
+});
 
 const brief = [
   "What the workflow is, in one or two sentences.",
@@ -40,7 +41,7 @@ export default function ContactPage() {
         }
         lede={
           <p>
-            The fastest way to start is an email. Tell us the workflow, who does it
+            The fastest way to start is a quick WhatsApp message or an email. Tell us the workflow, who does it
             today and what a bad day looks like. We reply within one business day —
             usually with a question or a first suggestion, not a calendar link.
           </p>
@@ -54,6 +55,16 @@ export default function ContactPage() {
               A paragraph is plenty.
             </p>
             <p>
+              <strong>WhatsApp (fastest)</strong>
+              <WhatsAppLink
+                location="contact_card"
+                className="btn btn-green btn-small"
+                style={{ marginTop: "6px", marginBottom: "14px" }}
+                text="Hi GreenFDE, here is the workflow we're looking to improve:"
+              >
+                <WhatsAppIcon /> Chat on WhatsApp
+              </WhatsAppLink>
+              <br />
               <strong>Email</strong>
               <a href={emailHref} style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>{site.email}</a>
               <br />
@@ -87,6 +98,13 @@ export default function ContactPage() {
               ))}
             </ul>
             <div className="actions" style={{ marginTop: "30px" }}>
+              <WhatsAppLink
+                location="contact_primary"
+                className="btn btn-green btn-large"
+                text="Hi GreenFDE, I'd like to share a workflow we're trying to automate."
+              >
+                <WhatsAppIcon /> Chat on WhatsApp
+              </WhatsAppLink>
               <a className="btn btn-ink btn-large" href={emailHref}>
                 Email {site.email} <ArrowUpRight />
               </a>

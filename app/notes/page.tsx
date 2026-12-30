@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { ArrowUpRight } from "@/components/icons";
@@ -7,12 +8,12 @@ import { JsonLd } from "@/components/json-ld";
 import { PageHero } from "@/components/page-hero";
 import { notes } from "@/lib/notes";
 
-export const metadata: Metadata = {
-  title: "Field notes — practical guides to AI delivery",
+export const metadata: Metadata = pageMeta({
+  title: "Field Notes — Forward-Deployed Engineering & AI Delivery Guides",
   description:
-    "Plain-English guides to forward-deployed engineering, AI agent costs and choosing between an FDE, a consultant and an automation agency.",
-  alternates: { canonical: "/notes/" },
-};
+    "Plain-English guides to forward-deployed engineering, AI consultant vs FDE comparisons, and real-world AI agent cost models. No email gate.",
+  path: "/notes/",
+});
 
 export default function NotesPage() {
   return (

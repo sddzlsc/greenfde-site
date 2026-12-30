@@ -10,11 +10,11 @@ export type Note = {
 export const notes: Note[] = [
   {
     slug: "what-is-a-forward-deployed-engineer",
-    title: "What is a forward-deployed engineer?",
+    title: "What is a forward-deployed engineer (FDE)?",
     description:
-      "A clear, jargon-free explanation of the forward-deployed engineer role — what FDEs do, what they are not, and how to tell a good one from a solutions architect in a hoodie.",
+      "A clear, jargon-free explanation of the forward-deployed engineer role — day-to-day duties, what FDEs are not, and how to tell a good one from a solutions architect in a hoodie.",
     date: "2026-12-25",
-    readTime: "6 min read",
+    readTime: "7 min read",
     tag: "Explainer",
   },
   {
@@ -28,9 +28,9 @@ export const notes: Note[] = [
   },
   {
     slug: "forward-deployed-engineer-vs-ai-consultant",
-    title: "FDE vs AI consultant vs automation agency",
+    title: "AI consultant vs forward-deployed engineer (FDE)",
     description:
-      "Who actually builds the thing? A comparison of forward-deployed engineers, AI consultants, automation agencies and staff augmentation — and when each one makes sense.",
+      "Who actually builds the thing? A comparison of AI consultants, forward-deployed engineers, automation agencies and staff augmentation — and when each one makes sense.",
     date: "2026-12-25",
     readTime: "7 min read",
     tag: "Comparison",

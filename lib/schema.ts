@@ -1,4 +1,4 @@
-import { site, offers, type Faq } from "./site";
+import { site, offers, services, type Faq } from "./site";
 
 const orgId = `${site.url}/#organization`;
 const siteId = `${site.url}/#website`;
@@ -17,13 +17,14 @@ export function organizationSchema() {
     foundingDate: "2026",
     knowsLanguage: ["en", "zh-CN"],
     areaServed: "Worldwide",
-    sameAs: [site.github],
+    sameAs: [site.github, site.whatsappBase],
     contactPoint: [
       {
         "@type": "ContactPoint",
         contactType: "sales",
         email: site.email,
         telephone: "+86-183-1585-2058",
+        url: site.whatsappBase,
         availableLanguage: ["English", "Chinese"],
       },
     ],
@@ -37,6 +38,19 @@ export function organizationSchema() {
         url: `${site.url}/ai-opportunity-sprint/`,
       },
     ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "GreenFDE Forward-Deployed Engineering Services",
+      itemListElement: services.map((service) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: service.name,
+          description: service.cardBlurb,
+          url: `${site.url}/services/${service.slug}/`,
+        },
+      })),
+    },
   };
 }
 

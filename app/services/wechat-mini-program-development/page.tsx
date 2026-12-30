@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { FaqList } from "@/components/faq-list";
@@ -8,12 +9,12 @@ import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import type { Faq } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "WeChat Mini Program development company",
+export const metadata: Metadata = pageMeta({
+  title: "WeChat Mini Program Development & Developer Services — From US$3,900",
   description:
-    "WeChat Mini Program development for international teams: retail, membership, booking and field operations in mainland China. Native or Taro builds, WeChat login, payments and launch coordination. From US$3,900.",
-  alternates: { canonical: "/services/wechat-mini-program-development/" },
-};
+    "WeChat Mini Program development for international teams: native or Taro builds, WeChat login, payments and launch coordination for China. Focused builds from US$3,900.",
+  path: "/services/wechat-mini-program-development/",
+});
 
 const faqs: Faq[] = [
   {

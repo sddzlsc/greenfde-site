@@ -5,14 +5,14 @@ import { ArrowUpRight, CheckIcon } from "@/components/icons";
 import { JsonLd } from "@/components/json-ld";
 import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema } from "@/lib/schema";
-import { services } from "@/lib/site";
+import { services , pageMeta } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Services — forward-deployed AI engineering",
+export const metadata: Metadata = pageMeta({
+  title: "Services — Forward-Deployed Engineering, AI Agents & Automation",
   description:
-    "Five ways GreenFDE helps teams ship: forward-deployed engineering, AI agents, workflow automation, WeChat Mini Programs and focused custom software.",
-  alternates: { canonical: "/services/" },
-};
+    "Five ways GreenFDE ships production software: forward-deployed engineering, custom AI agents, workflow automation, WeChat Mini Programs and custom MVPs.",
+  path: "/services/",
+});
 
 const included = [
   "One named senior engineer accountable for the outcome",

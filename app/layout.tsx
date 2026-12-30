@@ -9,6 +9,7 @@ import { Analytics } from "@/components/analytics";
 import { JsonLd } from "@/components/json-ld";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { WhatsAppFloat } from "@/components/whatsapp-link";
 import { organizationSchema, websiteSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
 
@@ -18,7 +19,7 @@ const bingVerification = process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION;
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "GreenFDE — AI automation & forward-deployed engineering",
+    default: "GreenFDE — Forward-Deployed AI Engineers & Automation (Sprint US$490)",
     template: "%s | GreenFDE",
   },
   description: site.description,
@@ -43,7 +44,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "/",
     siteName: site.name,
-    title: "GreenFDE — AI automation & forward-deployed engineering",
+    title: "GreenFDE — Forward-Deployed AI Engineers & Automation (Sprint US$490)",
     description: site.description,
     images: [
       {
@@ -56,7 +57,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "GreenFDE — AI automation & forward-deployed engineering",
+    title: "GreenFDE — Forward-Deployed AI Engineers & Automation (Sprint US$490)",
     description: site.description,
     images: ["/og.png"],
   },
@@ -83,6 +84,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <SiteHeader />
         <main id="main">{children}</main>
         <SiteFooter />
+        <WhatsAppFloat />
         <Analytics />
         <JsonLd data={[organizationSchema(), websiteSchema()]} />
       </body>

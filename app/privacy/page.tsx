@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/json-ld";
 import { breadcrumbSchema } from "@/lib/schema";
-import { site } from "@/lib/site";
+import { site , pageMeta } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Privacy policy",
-  description: "How GreenFDE handles information you send through this website.",
-  alternates: { canonical: "/privacy/" },
-};
+export const metadata: Metadata = pageMeta({
+  title: "Privacy Policy",
+  description:
+    "How GreenFDE handles enquiries, analytics consent and information sent through greenfde.com.",
+  path: "/privacy/",
+});
 
 export default function PrivacyPage() {
   return (

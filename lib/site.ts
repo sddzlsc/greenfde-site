@@ -1,17 +1,20 @@
+import type { Metadata } from "next";
+
 export const site = {
   name: "GreenFDE",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://greenfde.com").replace(/\/$/, ""),
   tagline: "Forward-deployed AI engineers who ship.",
   description:
-    "GreenFDE embeds senior engineers with your team to design, build and ship AI agents, workflow automation and custom software. Start with a fixed-scope five-day AI Opportunity Sprint.",
+    "GreenFDE embeds senior forward-deployed engineers with your team to design, build and ship AI agents, workflow automation and custom software. Start with a 5-day AI Opportunity Sprint for US$490.",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "sddzlsc@gmail.com",
   phoneDisplay: "+86 183 1585 2058",
   phoneHref: "tel:+8618315852058",
+  whatsappBase: "https://wa.me/8618315852058?s=p",
   wechat: "18315852058",
   github: "https://github.com/sddzlsc/fde",
   guide: "https://sddzlsc.github.io/fde/",
   markets: ["United States", "Canada", "United Kingdom & EU", "Australia"],
-  updated: "2026-12-25",
+  updated: "2026-12-30",
 } as const;
 
 export const sisterSites = [
@@ -33,6 +36,54 @@ export function mailto(subject = "Project enquiry", body = "") {
   return `mailto:${site.email}?${query.toString()}`;
 }
 
+export function whatsappUrl(
+  text = "Hi GreenFDE, I'd like to discuss an AI automation or forward-deployed engineering project.",
+) {
+  return `${site.whatsappBase}&text=${encodeURIComponent(text)}`;
+}
+
+export function pageMeta({
+  title,
+  description,
+  path,
+  type = "website",
+  absoluteTitle = false,
+}: {
+  title: string;
+  description: string;
+  path: string;
+  type?: "website" | "article";
+  absoluteTitle?: boolean;
+}): Metadata {
+  const fullTitle = absoluteTitle ? title : `${title} | ${site.name}`;
+  return {
+    title: absoluteTitle ? { absolute: title } : title,
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      type,
+      locale: "en_US",
+      url: path,
+      siteName: site.name,
+      title: fullTitle,
+      description,
+      images: [
+        {
+          url: "/og.png",
+          width: 1200,
+          height: 630,
+          alt: fullTitle,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: fullTitle,
+      description,
+      images: ["/og.png"],
+    },
+  };
+}
 export const offers = {
   sprint: {
     name: "AI Opportunity Sprint",

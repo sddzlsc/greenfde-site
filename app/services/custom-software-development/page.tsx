@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { FaqList } from "@/components/faq-list";
@@ -8,12 +9,12 @@ import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import type { Faq } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "AI-native custom software development",
+export const metadata: Metadata = pageMeta({
+  title: "AI-Native Custom Software Development & MVPs — From US$4,900",
   description:
-    "Focused web apps, internal tools, portals and AI-native MVPs built by senior engineers. TypeScript, Next.js, Python, Postgres and a boringly reliable stack. First release from US$4,900.",
-  alternates: { canonical: "/services/custom-software-development/" },
-};
+    "Focused web apps, internal tools, portals and AI-native MVPs built by senior engineers (TypeScript, Next.js, Python, Postgres). First production release from US$4,900.",
+  path: "/services/custom-software-development/",
+});
 
 const faqs: Faq[] = [
   {

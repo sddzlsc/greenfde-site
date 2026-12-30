@@ -4,6 +4,8 @@ import { CtaBand } from "@/components/cta-band";
 import { JsonLd } from "@/components/json-ld";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
+import { WhatsAppIcon } from "@/components/icons";
+import { WhatsAppLink } from "@/components/whatsapp-link";
 
 type TocItem = { id: string; label: string };
 
@@ -84,9 +86,18 @@ export function ArticleShell({
               The five-day AI Opportunity Sprint turns your workflow into one scored,
               costed recommendation — for US$490, credited toward a build.
             </p>
-            <Link href="/ai-opportunity-sprint/" className="btn btn-lime" style={{ marginTop: "18px" }}>
-              See the Sprint
-            </Link>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginTop: "18px" }}>
+              <Link href="/ai-opportunity-sprint/" className="btn btn-lime">
+                See the Sprint
+              </Link>
+              <WhatsAppLink
+                location="article_sidebar"
+                className="btn btn-ghost-light"
+                text={`Hi GreenFDE, I just read "${title}" and have a question about our workflow.`}
+              >
+                <WhatsAppIcon /> WhatsApp
+              </WhatsAppLink>
+            </div>
           </div>
           {toc.length > 0 && (
             <nav className="toc" aria-label="On this page">

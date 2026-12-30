@@ -10,14 +10,14 @@ import {
   faqSchema,
   serviceSchema,
 } from "@/lib/schema";
-import { offers, site, type Faq } from "@/lib/site";
+import { offers, site, type Faq , pageMeta } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Forward-deployed engineering services",
+export const metadata: Metadata = pageMeta({
+  title: "Forward-Deployed Engineering Services (From US$4,900)",
   description:
-    "Embed a forward-deployed AI engineer with your team. GreenFDE maps the real workflow, builds a production pilot and hands over a system you own. Pilots from US$4,900.",
-  alternates: { canonical: "/services/forward-deployed-engineering/" },
-};
+    "Embed a senior forward-deployed AI engineer with your team. GreenFDE maps real workflows, ships a production pilot (from US$4,900) and hands over clean code.",
+  path: "/services/forward-deployed-engineering/",
+});
 
 const faqs: Faq[] = [
   {

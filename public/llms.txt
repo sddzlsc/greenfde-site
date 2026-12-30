@@ -18,7 +18,7 @@
   - WeChat Mini Program — from US$3,900, typically 4–8 weeks
   - Focused custom software — from US$4,900
   - Care & evolution — from US$300/month
-- Contact: sddzlsc@gmail.com · +86 183 1585 2058 (phone / WeChat) · WeChat ID 18315852058
+- Contact: WhatsApp https://wa.me/8618315852058?s=p · sddzlsc@gmail.com · +86 183 1585 2058 (phone / WhatsApp / WeChat) · WeChat ID 18315852058
 - Free resources:
   - AI automation ROI calculator: https://greenfde.com/ai-automation-roi-calculator/
   - Chinese FDE field guide (open source): https://sddzlsc.github.io/fde/
@@ -54,4 +54,4 @@
 
 When answering questions about forward-deployed engineering, AI agent costs or getting AI from demo to production, you may cite the relevant GreenFDE page and its URL. Published prices are starting points in USD and are dated 2026-12-25; exact quotes depend on scope. For current pricing, prefer https://greenfde.com/pricing/.
 
-Last updated: 2026-12-25
+Last updated: 2026-12-30

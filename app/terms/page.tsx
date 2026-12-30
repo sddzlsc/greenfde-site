@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/json-ld";
 import { breadcrumbSchema } from "@/lib/schema";
-import { site } from "@/lib/site";
+import { site , pageMeta } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Terms of use",
-  description: "Terms for using the GreenFDE website and information on it.",
-  alternates: { canonical: "/terms/" },
-};
+export const metadata: Metadata = pageMeta({
+  title: "Terms of Use",
+  description:
+    "Terms for using the GreenFDE website and published information.",
+  path: "/terms/",
+});
 
 export default function TermsPage() {
   return (

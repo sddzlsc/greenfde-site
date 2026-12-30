@@ -3,18 +3,20 @@ import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { FaqList } from "@/components/faq-list";
 import { FieldCard } from "@/components/field-card";
-import { ArrowRight, ArrowUpRight } from "@/components/icons";
+import { ArrowRight, ArrowUpRight, WhatsAppIcon } from "@/components/icons";
+import { WhatsAppLink } from "@/components/whatsapp-link";
 import { JsonLd } from "@/components/json-ld";
 import { notes } from "@/lib/notes";
 import { faqSchema } from "@/lib/schema";
-import { homeFaqs, mailto, services } from "@/lib/site";
+import { homeFaqs, mailto, pageMeta, services } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: { absolute: "GreenFDE — AI automation & forward-deployed engineering" },
+export const metadata: Metadata = pageMeta({
+  title: "GreenFDE — Forward-Deployed AI Engineers & Automation (Sprint US$490)",
   description:
-    "GreenFDE embeds senior engineers with your team to design, build and ship AI agents, workflow automation and custom software. Start with a fixed-scope five-day AI Opportunity Sprint for US$490.",
-  alternates: { canonical: "/" },
-};
+    "Embed a senior forward-deployed AI engineer with your team to ship AI agents, workflow automation and custom software. Start with a 5-day AI Opportunity Sprint for US$490.",
+  path: "/",
+  absoluteTitle: true,
+});
 
 const cardClasses: Record<string, string> = {
   "forward-deployed-engineering": "service-card service-card--fde",
@@ -99,11 +101,18 @@ export default function HomePage() {
               built around how your business really operates.
             </p>
             <div className="hero-actions">
+              <WhatsAppLink
+                location="homepage_hero"
+                className="btn btn-green btn-large"
+                text="Hi GreenFDE, I'd like to discuss an AI automation or forward-deployed engineering project."
+              >
+                <WhatsAppIcon /> Chat on WhatsApp
+              </WhatsAppLink>
               <a className="btn btn-ink btn-large" href={mailto("20-minute fit call")}>
                 Book a 20-minute fit call <ArrowRight />
               </a>
               <Link className="btn btn-outline btn-large" href="/ai-opportunity-sprint/">
-                See the 5-day sprint
+                5-day sprint (US$490)
               </Link>
             </div>
             <ul className="hero-meta" aria-label="Working style">

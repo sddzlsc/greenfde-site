@@ -4,14 +4,15 @@ import { ArticleShell } from "@/components/article-shell";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
 import { faqSchema } from "@/lib/schema";
-import { site, type Faq } from "@/lib/site";
+import { site, type Faq , pageMeta } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "How much does an AI agent cost in 2026?",
+export const metadata: Metadata = pageMeta({
+  title: "How Much Does an AI Agent Cost in 2026? Build & Running Cost Guide",
   description:
-    "A practical cost model for a production AI agent: build ranges, running costs, integration and evaluation effort, hidden costs and how to get a fixed quote.",
-  alternates: { canonical: "/notes/how-much-does-an-ai-agent-cost/" },
-};
+    "Practical cost breakdown for a production AI agent in 2026: discovery, build ranges, integrations, evaluations, model usage, ongoing care and hidden costs.",
+  path: "/notes/how-much-does-an-ai-agent-cost/",
+  type: "article",
+});
 
 const faqs: Faq[] = [
   {

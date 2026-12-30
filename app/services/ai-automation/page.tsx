@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { FaqList } from "@/components/faq-list";
@@ -8,12 +9,12 @@ import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import type { Faq } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "AI automation agency & workflow services",
+export const metadata: Metadata = pageMeta({
+  title: "AI Workflow Automation Services — Production Pilots From US$4,900",
   description:
-    "AI workflow automation for document-heavy, high-handoff operations. We map the process, remove the manual glue and use AI only where it earns its place. Pilots from US$4,900.",
-  alternates: { canonical: "/services/ai-automation/" },
-};
+    "Process-first AI workflow automation for document-heavy, high-handoff operations. Deterministic rules where stable, AI where it earns its place. Pilots from US$4,900.",
+  path: "/services/ai-automation/",
+});
 
 const faqs: Faq[] = [
   {

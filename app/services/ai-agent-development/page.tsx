@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { FaqList } from "@/components/faq-list";
@@ -8,12 +9,12 @@ import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 import type { Faq } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "AI agent development company & services",
+export const metadata: Metadata = pageMeta({
+  title: "Custom AI Agent Development Services — Pilots From US$4,900",
   description:
-    "Custom AI agent development for support triage, research, document and back-office workflows. RAG, tool use, guardrails, evaluations and production deployment. Pilots from US$4,900.",
-  alternates: { canonical: "/services/ai-agent-development/" },
-};
+    "Production AI agent development for support triage, research, document workflows and back-office ops. RAG, tool use, guardrails and evals. Pilots from US$4,900.",
+  path: "/services/ai-agent-development/",
+});
 
 const faqs: Faq[] = [
   {

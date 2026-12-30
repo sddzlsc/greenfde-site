@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Link from "next/link";
 import { CtaBand } from "@/components/cta-band";
 import { FaqList } from "@/components/faq-list";
@@ -9,12 +10,12 @@ import { RoiCalculator } from "@/components/roi-calculator";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import type { Faq } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "AI automation ROI calculator (free)",
+export const metadata: Metadata = pageMeta({
+  title: "Free AI Automation ROI Calculator — Payback & Net Gain Model",
   description:
-    "Estimate the annual value, first-year net gain and payback period of an AI automation project. Free, no email required.",
-  alternates: { canonical: "/ai-automation-roi-calculator/" },
-};
+    "Estimate annual hours saved, first-year net value and payback period for an AI automation or agent project. Free interactive calculator, no email required.",
+  path: "/ai-automation-roi-calculator/",
+});
 
 const faqs: Faq[] = [
   {

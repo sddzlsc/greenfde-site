@@ -4,14 +4,15 @@ import { ArticleShell } from "@/components/article-shell";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
 import { faqSchema } from "@/lib/schema";
-import { site, type Faq } from "@/lib/site";
+import { pageMeta, site, type Faq } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "FDE vs AI consultant vs automation agency",
+export const metadata: Metadata = pageMeta({
+  title: "AI Consultant vs Forward-Deployed Engineer (FDE): Key Differences",
   description:
-    "Forward-deployed engineer, AI consultant, automation agency or staff augmentation: who actually builds the thing, what you are buying and when each makes sense.",
-  alternates: { canonical: "/notes/forward-deployed-engineer-vs-ai-consultant/" },
-};
+    "AI consultant vs forward-deployed engineer vs automation agency: who actually builds the system, how pricing and accountability differ, and which model fits your team.",
+  path: "/notes/forward-deployed-engineer-vs-ai-consultant/",
+  type: "article",
+});
 
 const faqs: Faq[] = [
   {
@@ -207,6 +208,30 @@ export default function ComparisonArticle() {
           consultant may be the better choice. We would rather say that than mis-sell
           an engagement.
         </p>
+
+        <h2>Related guides &amp; next steps</h2>
+        <ul>
+          <li>
+            <Link href="/notes/what-is-a-forward-deployed-engineer/">
+              What is a forward-deployed engineer (FDE)? Role, duties &amp; model
+            </Link>
+          </li>
+          <li>
+            <Link href="/notes/how-much-does-an-ai-agent-cost/">
+              How much does an AI agent cost in 2026?
+            </Link>
+          </li>
+          <li>
+            <Link href="/services/forward-deployed-engineering/">
+              Forward-deployed engineering services (pilot from US$4,900)
+            </Link>
+          </li>
+          <li>
+            <Link href="/ai-opportunity-sprint/">
+              Start with a 5-day AI Opportunity Sprint (US$490)
+            </Link>
+          </li>
+        </ul>
 
         <h2>Quick questions</h2>
         <FaqList items={faqs} id="comparison-faq" />

@@ -6,14 +6,14 @@ import { ArrowRight, CheckIcon } from "@/components/icons";
 import { JsonLd } from "@/components/json-ld";
 import { PageHero } from "@/components/page-hero";
 import { breadcrumbSchema, faqSchema, offerSchema } from "@/lib/schema";
-import { mailto, site, type Faq } from "@/lib/site";
+import { mailto, site, type Faq , pageMeta } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "AI Opportunity Sprint — 5 days, US$490",
+export const metadata: Metadata = pageMeta({
+  title: "AI Opportunity Sprint — 5-Day Fixed-Scope AI Audit (US$490)",
   description:
-    "A fixed-scope, five-day AI Opportunity Sprint. We map your workflows, score the opportunities, build an ROI model and give you a go/no-go pilot plan. US$490, credited toward a build.",
-  alternates: { canonical: "/ai-opportunity-sprint/" },
-};
+    "Fixed-scope 5-day AI Opportunity Sprint for US$490 (credited toward a build). Get a workflow map, scored opportunity list, ROI model, pilot blueprint and go/no-go memo.",
+  path: "/ai-opportunity-sprint/",
+});
 
 const faqs: Faq[] = [
   {
